@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepali Nagwade — Full-Stack Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Deepali Nagwade, Full-Stack Software Engineer specializing in React, TypeScript, Node.js, Java/Spring Boot, Kafka event-driven systems, cloud-native microservices, and AI-assisted workflows."
+  />
+  <meta property="og:title" content="Deepali Nagwade — Full-Stack Software Engineer" />
+  <meta
+    property="og:description"
+    content="Scalable distributed systems, low-latency event streams, and full-stack web platforms built with React, TypeScript, Node.js, Java/Spring Boot, and GCP/AWS."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231E1A17'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F6F2EB' font-family='Georgia,serif' font-size='30'%3EDN%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles/main.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("dn-theme");
+        var prefersDark =
+          window.matchMedia &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Deepali Nagwade",
+      "jobTitle": "Full-Stack Software Engineer",
+      "email": "mailto:deepali.nagwade04@gmail.com",
+      "telephone": "+1-551-580-9432",
+      "sameAs": ["https://www.linkedin.com/in/deepalinagwade/"],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stevens Institute of Technology"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Shri GS Institute of Technology and Science"
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Deepali Nagwade Home">
+        <span class="brand-mark">Deepali Nagwade</span>
+        <span class="brand-role">Full-Stack Engineer</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#systems">Systems</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Switch light or dark theme"
+        >
+          <svg
+            id="theme-icon-sun"
+            width="17"
+            height="17"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg
+            id="theme-icon-moon"
+            width="17"
+            height="17"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            hidden
+          >
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a
+          id="nav-resume-link"
+          class="nav-resume-btn"
+          href="assets/Deepali_Nagwade_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Resume</span>
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M7 17 17 7"></path>
+            <path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+
+        <button
+          id="mobile-menu-toggle"
+          class="icon-btn menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <div class="container mobile-drawer-inner">
+        <a class="nav-link" href="#systems">Selected Systems</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#skills">Technical Skills</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a
+          class="nav-link"
+          href="assets/Deepali_Nagwade_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Download Resume (PDF) ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker">
+              <span>United States</span>
+              <span class="hero-kicker-sep" aria-hidden="true">/</span>
+              <span>Open to Relocation</span>
+              <span class="hero-kicker-sep" aria-hidden="true">/</span>
+              <span>MS Computer Science</span>
+            </p>
+            <h1 id="hero-heading" class="hero-title">
+              Engineering <em>low-latency</em> distributed systems &amp; full-stack platforms.
+            </h1>
+            <p class="hero-lead">
+              I'm Deepali Nagwade, a Full-Stack Software Engineer building scalable
+              e-commerce, enterprise web applications, and event-driven cloud
+              architectures across React, TypeScript, Node.js, Java/Spring Boot,
+              Apache Kafka, GCP, AWS, and agentic AI workflows.
+            </p>
+            <div class="hero-actions">
+              <a id="cta-systems" class="btn btn-primary" href="#systems">
+                Explore Selected Systems
+              </a>
+              <a
+                id="cta-resume"
+                class="btn btn-secondary"
+                href="assets/Deepali_Nagwade_Resume.pdf"
+                download="Deepali_Nagwade_Resume.pdf"
+              >
+                Download Resume
+              </a>
+              <a
+                id="cta-linkedin"
+                class="btn btn-ghost"
+                href="https://www.linkedin.com/in/deepalinagwade/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn ↗
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-figure reveal">
+            <div class="hero-image-wrap">
+              <img
+                src="assets/hero-motif.jpg"
+                alt="Architectural sculptural study representing modular distributed systems and layered engineering craft"
+                width="960"
+                height="720"
+              />
+            </div>
+            <figcaption class="hero-figcaption">
+              <strong>Core Focus</strong>
+              <span>Microservices · Event Streams · Agentic Workflows</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="impact-ledger reveal" aria-label="Selected production metrics">
+          <div class="metric-item">
+            <span class="metric-value">100K+</span>
+            <span class="metric-label">Daily e-commerce orders processed across distributed Java &amp; Solr microservices</span>
+            <span class="metric-source">Infosys / Ajio</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">&lt; 2s</span>
+            <span class="metric-label">Real-time Kafka order updates at 500+ orders/min during flash sales</span>
+            <span class="metric-source">Event Streaming</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">5,000+</span>
+            <span class="metric-label">Equipment listings powered by React, Node.js, PostgreSQL &amp; Kafka catalog services</span>
+            <span class="metric-source">PWI Commerce</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">75+ hrs</span>
+            <span class="metric-label">Monthly team time saved via automated payroll reporting &amp; shop-drawing pipelines</span>
+            <span class="metric-source">Enterprise Automation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Systems & Projects -->
+    <section id="systems" class="section" aria-labelledby="systems-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index">01</span>
+          <h2 id="systems-heading" class="section-title">Selected Systems &amp; Projects</h2>
+          <p class="section-subtitle">
+            Flagship production architectures and personal engineering builds across
+            real-time streaming, cloud data pipelines, and agentic developer automation.
+          </p>
+        </header>
+
+        <div class="filter-bar reveal" role="region" aria-label="Filter projects by category">
+          <div class="filter-tabs">
+            <button
+              id="filter-all"
+              class="filter-tab"
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All Work
+            </button>
+            <button
+              id="filter-realtime"
+              class="filter-tab"
+              type="button"
+              data-filter="realtime"
+              aria-pressed="false"
+            >
+              Real-Time &amp; Streaming
+            </button>
+            <button
+              id="filter-fullstack"
+              class="filter-tab"
+              type="button"
+              data-filter="fullstack"
+              aria-pressed="false"
+            >
+              Full-Stack &amp; Cloud
+            </button>
+            <button
+              id="filter-ai"
+              class="filter-tab"
+              type="button"
+              data-filter="ai"
+              aria-pressed="false"
+            >
+              AI &amp; Automation
+            </button>
+          </div>
+          <span id="systems-count" class="filter-count" aria-live="polite">
+            Showing 5 of 5 systems
+          </span>
+        </div>
+
+        <div class="systems-grid">
+          <!-- Featured Personal Project -->
+          <article
+            class="system-card system-card--featured reveal"
+            data-category="realtime fullstack"
+          >
+            <div>
+              <div class="system-meta">
+                <span class="system-kind system-kind--project">Featured Project</span>
+                <span class="system-period">Mar 2026 – May 2026</span>
+              </div>
+              <h3 class="system-title">All Football: Real-Time Soccer Analytics</h3>
+              <p class="system-summary">
+                A live match intelligence platform combining a React and Redux
+                dashboard with GraphQL, REST APIs, Nuxt UI, WebSockets, and Apache Kafka
+                to ingest and stream live telemetry from 20+ concurrent matches without
+                frame drops or stale state.
+              </p>
+              <div class="system-outcomes">
+                <div class="outcome-stat">
+                  <strong>&lt; 100 ms</strong>
+                  <span>End-to-end UI update latency</span>
+                </div>
+                <div class="outcome-stat">
+                  <strong>20+ games</strong>
+                  <span>Concurrent live match streams</span>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li class="tag">React</li>
+                <li class="tag">Redux</li>
+                <li class="tag">GraphQL</li>
+                <li class="tag">REST APIs</li>
+                <li class="tag">Nuxt UI</li>
+                <li class="tag">WebSockets</li>
+                <li class="tag">Apache Kafka</li>
+              </ul>
+            </div>
+
+            <div class="featured-side">
+              <p class="featured-side-label">Streaming Data Flow</p>
+              <ol class="pipeline-flow">
+                <li class="pipeline-step">
+                  <span class="pipeline-step-num">01</span>
+                  <span><strong>Kafka Event Ingestion</strong> partitions live match events across concurrent games.</span>
+                </li>
+                <li class="pipeline-step">
+                  <span class="pipeline-step-num">02</span>
+                  <span><strong>GraphQL + WebSocket Fan-Out</strong> pushes incremental deltas rather than polling full payloads.</span>
+                </li>
+                <li class="pipeline-step">
+                  <span class="pipeline-step-num">03</span>
+                  <span><strong>Normalized Redux Store</strong> reconciles updates in under 100 ms across live scoreboard views.</span>
+                </li>
+              </ol>
+            </div>
+          </article>
+
+          <!-- Production System 1 -->
+          <article class="system-card reveal" data-category="realtime fullstack ai">
+            <div class="system-meta">
+              <span class="system-kind">Production System · PWI</span>
+              <span class="system-period">2024 – Present</span>
+            </div>
+            <h3 class="system-title">E-Commerce Product Catalog &amp; B2B AI Quote Agent</h3>
+            <p class="system-summary">
+              Architected customer-facing product-catalog microservices powering 5,000+
+              equipment listings, paired with an event-driven .NET AI agent automating
+              complex B2B quote generation workflows.
+            </p>
+            <div class="system-outcomes">
+              <div class="outcome-stat">
+                <strong>5,000+</strong>
+                <span>Equipment listings served</span>
+              </div>
+              <div class="outcome-stat">
+                <strong>Event-Driven</strong>
+                <span>Automated B2B quoting</span>
+              </div>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li class="tag">React</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">Node.js</li>
+              <li class="tag">PostgreSQL</li>
+              <li class="tag">Apache Kafka</li>
+              <li class="tag">.NET</li>
+            </ul>
+            <button
+              id="arch-btn-catalog"
+              class="arch-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="arch-panel-catalog"
+            >
+              <span>Architecture Notes</span>
+              <svg class="arch-toggle-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <div id="arch-panel-catalog" class="arch-panel" hidden>
+              <dl>
+                <div>
+                  <dt>Challenge</dt>
+                  <dd>Expose thousands of structured industrial equipment configurations with fast catalog updates and responsive B2B quoting.</dd>
+                </div>
+                <div>
+                  <dt>Design</dt>
+                  <dd>Decoupled React/TypeScript storefront and Node.js/PostgreSQL catalog microservices via Kafka topics, feeding a .NET event-driven AI agent for quote automation.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Production System 2 -->
+          <article class="system-card reveal" data-category="fullstack">
+            <div class="system-meta">
+              <span class="system-kind">Production System · PWI</span>
+              <span class="system-period">2024 – Present</span>
+            </div>
+            <h3 class="system-title">Zero-Downtime Firestore → Supabase Pipeline &amp; Search Indexer</h3>
+            <p class="system-summary">
+              Engineered a zero-downtime data migration pipeline transforming nested
+              Firestore collections into normalized Supabase PostgreSQL schemas, plus a
+              custom GCP Cloud Functions Algolia indexer replacing Google's deprecated
+              extension.
+            </p>
+            <div class="system-outcomes">
+              <div class="outcome-stat">
+                <strong>Zero Downtime</strong>
+                <span>NoSQL to relational cutover</span>
+              </div>
+              <div class="outcome-stat">
+                <strong>Sub-Second</strong>
+                <span>SPA search &amp; filtering</span>
+              </div>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li class="tag">GCP Cloud Functions</li>
+              <li class="tag">Node.js</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">Firestore</li>
+              <li class="tag">Supabase</li>
+              <li class="tag">Algolia</li>
+            </ul>
+            <button
+              id="arch-btn-migration"
+              class="arch-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="arch-panel-migration"
+            >
+              <span>Architecture Notes</span>
+              <svg class="arch-toggle-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <div id="arch-panel-migration" class="arch-panel" hidden>
+              <dl>
+                <div>
+                  <dt>Challenge</dt>
+                  <dd>Migrate deeply nested document data into relational tables without service interruption while keeping live search reliable after the official extension deprecation.</dd>
+                </div>
+                <div>
+                  <dt>Design</dt>
+                  <dd>Built idempotent Cloud Functions sync workers with Cloud Logging and failure alerts to maintain schema parity and sub-second Algolia indexing across React SPAs.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Production System 3 -->
+          <article class="system-card reveal" data-category="ai fullstack">
+            <div class="system-meta">
+              <span class="system-kind">Engineering Platform · PWI</span>
+              <span class="system-period">2024 – Present</span>
+            </div>
+            <h3 class="system-title">Parallel Agentic Workflows &amp; Custom MCP Integrations</h3>
+            <p class="system-summary">
+              Orchestrated parallel agentic workflows using Claude Code and custom Model
+              Context Protocol (MCP) data and service integrations alongside Firebase
+              Auth and GitHub Actions CI/CD across 12 production web applications.
+            </p>
+            <div class="system-outcomes">
+              <div class="outcome-stat">
+                <strong>12 Apps</strong>
+                <span>Production repos accelerated</span>
+              </div>
+              <div class="outcome-stat">
+                <strong>End-to-End</strong>
+                <span>Tests, SQL migrations &amp; reviews</span>
+              </div>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li class="tag">Claude Code</li>
+              <li class="tag">MCP</li>
+              <li class="tag">Firebase Auth</li>
+              <li class="tag">GitHub Actions</li>
+              <li class="tag">CI/CD</li>
+            </ul>
+            <button
+              id="arch-btn-mcp"
+              class="arch-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="arch-panel-mcp"
+            >
+              <span>Architecture Notes</span>
+              <svg class="arch-toggle-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <div id="arch-panel-mcp" class="arch-panel" hidden>
+              <dl>
+                <div>
+                  <dt>Challenge</dt>
+                  <dd>Maintain engineering velocity, consistent unit testing, and safe SQL migrations across a dozen active full-stack applications.</dd>
+                </div>
+                <div>
+                  <dt>Design</dt>
+                  <dd>Connected internal data and services through custom MCP tools so parallel Claude Code sessions execute repeatable coding, migration, and review pipelines gated by GitHub Actions.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Production System 4 -->
+          <article class="system-card reveal" data-category="realtime">
+            <div class="system-meta">
+              <span class="system-kind">Production System · Infosys / Ajio</span>
+              <span class="system-period">2018 – 2021</span>
+            </div>
+            <h3 class="system-title">High-Throughput Flash-Sale Order &amp; Search Engine</h3>
+            <p class="system-summary">
+              Built customer-facing order-tracking, Apache Solr catalog search, and
+              Apache Kafka real-time order feeds handling 100K+ daily orders with
+              idempotent checkout, cancellation, and refund workflows.
+            </p>
+            <div class="system-outcomes">
+              <div class="outcome-stat">
+                <strong>100K+/day</strong>
+                <span>Enterprise e-commerce volume</span>
+              </div>
+              <div class="outcome-stat">
+                <strong>99.9%</strong>
+                <span>Order-processing reliability</span>
+              </div>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li class="tag">Java</li>
+              <li class="tag">Spring Boot</li>
+              <li class="tag">gRPC</li>
+              <li class="tag">Apache Kafka</li>
+              <li class="tag">Apache Solr</li>
+              <li class="tag">Oracle SQL</li>
+            </ul>
+            <button
+              id="arch-btn-ajio"
+              class="arch-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="arch-panel-ajio"
+            >
+              <span>Architecture Notes</span>
+              <svg class="arch-toggle-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <div id="arch-panel-ajio" class="arch-panel" hidden>
+              <dl>
+                <div>
+                  <dt>Challenge</dt>
+                  <dd>Sustain 500+ orders/minute during flash-sale traffic spikes without duplicate charges or delayed customer tracking states.</dd>
+                </div>
+                <div>
+                  <dt>Design</dt>
+                  <dd>Combined Kafka event streams surfacing live updates within 2 seconds, optimized Solr indexing and caching, and idempotent Spring Boot / Hibernate APIs backed by JUnit suites.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index">02</span>
+          <h2 id="experience-heading" class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">
+            Six+ years delivering resilient enterprise software, mentoring interns and
+            cross-functional teams, and owning systems from schema design through CI/CD.
+          </p>
+        </header>
+
+        <div class="experience-list">
+          <!-- PWI -->
+          <article class="role-entry reveal">
+            <div class="role-aside">
+              <span class="role-period">Jul 2024 – Present</span>
+              <h3 class="role-company">PWI</h3>
+              <span class="role-location">Nappanee, IN</span>
+            </div>
+            <div class="role-body">
+              <h4 class="role-title">Full Stack Software Engineer</h4>
+              <ul class="role-bullets">
+                <li>
+                  Architected full-stack e-commerce product-catalog microservices using
+                  <strong>React, TypeScript, Node.js, PostgreSQL, and Apache Kafka</strong>,
+                  powering a customer-facing commerce platform with <strong>5,000+ equipment listings</strong>;
+                  built an event-driven AI agent using <strong>.NET</strong> to automate B2B quote workflows.
+                </li>
+                <li>
+                  Built an end-to-end Employee Directory and Time-Off Management System
+                  using <strong>React, GCP/Firebase, Flutter, Cloud Functions, and Cloud Storage</strong>
+                  for <strong>300+ employees</strong>, with role-based access control (RBAC)
+                  and automated payroll reports saving <strong>60+ hours/month</strong>.
+                </li>
+                <li>
+                  Architected a <strong>zero-downtime data migration</strong> and
+                  relational/NoSQL data modeling pipeline using GCP Cloud Functions,
+                  Node.js, and TypeScript to transition nested Firestore collections into
+                  normalized <strong>Supabase (PostgreSQL)</strong> schemas.
+                </li>
+                <li>
+                  Built a custom <strong>GCP Cloud Functions indexing service</strong>
+                  with Cloud Logging and failure alerts to replace Google's deprecated
+                  Firestore-to-Algolia extension, powering sub-second search and filtering
+                  across React SPAs.
+                </li>
+                <li>
+                  Orchestrated parallel agentic workflows using <strong>Claude Code</strong>
+                  and custom <strong>Model Context Protocol (MCP)</strong> data and service
+                  integrations alongside Firebase Auth and GitHub Actions CI/CD across
+                  <strong>12 production web applications</strong>.
+                </li>
+                <li>
+                  Engineered a Production Capacity Planner, Inventory Management workflows,
+                  and automated engineering shop-drawing pipelines, forecasting labor
+                  workloads and eliminating manual drafting bottlenecks to save
+                  <strong>15+ hours/month</strong>.
+                </li>
+              </ul>
+              <ul class="tag-list" aria-label="PWI tech stack">
+                <li class="tag">React</li>
+                <li class="tag">TypeScript</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">Supabase</li>
+                <li class="tag">Apache Kafka</li>
+                <li class="tag">.NET</li>
+                <li class="tag">GCP / Firebase</li>
+                <li class="tag">Flutter</li>
+                <li class="tag">Algolia</li>
+                <li class="tag">Claude Code &amp; MCP</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Anuta Networks -->
+          <article class="role-entry reveal">
+            <div class="role-aside">
+              <span class="role-period">Jul 2021 – Jul 2022</span>
+              <h3 class="role-company">Anuta Networks</h3>
+              <span class="role-location">Bengaluru, KA</span>
+            </div>
+            <div class="role-body">
+              <h4 class="role-title">Software Engineer</h4>
+              <ul class="role-bullets">
+                <li>
+                  Developed full-stack web dashboards and <strong>Node.js/Express</strong>
+                  and <strong>Java/Spring Boot</strong> RESTful APIs for a distributed
+                  network orchestration platform managing <strong>3,000+ enterprise devices</strong>;
+                  owned UI/API integration from requirements through deployment.
+                </li>
+                <li>
+                  Offloaded long-running API requests to <strong>RabbitMQ-backed</strong>
+                  asynchronous background workers, reducing peak UI/API response latency by
+                  <strong>12%</strong>; leveraged <strong>AWS CloudWatch, Lambda, and S3</strong>
+                  for observability and fault isolation.
+                </li>
+                <li>
+                  Automated testing and release workflows using Python tooling and
+                  <strong>GitLab/Jenkins CI/CD pipelines</strong>, cutting build and
+                  deployment execution time by <strong>57%</strong>.
+                </li>
+              </ul>
+              <ul class="tag-list" aria-label="Anuta Networks tech stack">
+                <li class="tag">Node.js</li>
+                <li class="tag">Express.js</li>
+                <li class="tag">Java</li>
+                <li class="tag">Spring Boot</li>
+                <li class="tag">RabbitMQ</li>
+                <li class="tag">AWS Lambda &amp; S3</li>
+                <li class="tag">CloudWatch</li>
+                <li class="tag">Python</li>
+                <li class="tag">GitLab / Jenkins</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Infosys -->
+          <article class="role-entry reveal">
+            <div class="role-aside">
+              <span class="role-period">Jun 2018 – Jul 2021</span>
+              <h3 class="role-company">Infosys Ltd</h3>
+              <span class="role-location">Bengaluru, KA</span>
+            </div>
+            <div class="role-body">
+              <h4 class="role-title">Senior Systems Engineer</h4>
+              <ul class="role-bullets">
+                <li>
+                  Built customer-facing order-tracking and catalog-search microservices
+                  using <strong>Java Spring Boot, gRPC, and Apache Solr</strong> for Ajio's
+                  enterprise e-commerce platforms handling <strong>100K+ orders/day</strong>,
+                  optimizing query indexing and caching.
+                </li>
+                <li>
+                  Implemented a real-time recent-orders feed powered by
+                  <strong>Apache Kafka event streams</strong>, surfacing live order updates
+                  within <strong>2 seconds</strong> at <strong>500+ orders/minute</strong>
+                  during high-traffic flash sales.
+                </li>
+                <li>
+                  Designed RESTful checkout, cancellation, and refund workflows with
+                  <strong>Spring Boot, Hibernate/JPA, and Oracle SQL</strong>; implemented
+                  idempotent API handlers and automated JUnit suites to maintain
+                  <strong>99.9% order-processing reliability</strong>.
+                </li>
+              </ul>
+              <ul class="tag-list" aria-label="Infosys tech stack">
+                <li class="tag">Java</li>
+                <li class="tag">Spring Boot</li>
+                <li class="tag">gRPC</li>
+                <li class="tag">Apache Solr</li>
+                <li class="tag">Apache Kafka</li>
+                <li class="tag">Hibernate / JPA</li>
+                <li class="tag">Oracle SQL</li>
+                <li class="tag">JUnit</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index">03</span>
+          <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Full-stack depth spanning modern frontend interfaces, high-throughput backend
+            services, distributed data systems, cloud infrastructure, and agentic AI tooling.
+          </p>
+        </header>
+
+        <div class="skills-controls reveal">
+          <div class="skill-search-wrap">
+            <svg
+              class="skill-search-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <label class="sr-only" for="skill-search-input">Filter technical skills</label>
+            <input
+              id="skill-search-input"
+              class="skill-search"
+              type="search"
+              placeholder="Filter skills (e.g. Kafka, React, GCP, MCP)..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="quick-filters" aria-label="Quick skill highlights">
+            <span class="quick-filter-label">Quick highlight:</span>
+            <button class="quick-chip" type="button" data-quick-skill="React">React</button>
+            <button class="quick-chip" type="button" data-quick-skill="Kafka">Kafka</button>
+            <button class="quick-chip" type="button" data-quick-skill="Java">Java</button>
+            <button class="quick-chip" type="button" data-quick-skill="GCP">GCP</button>
+            <button class="quick-chip" type="button" data-quick-skill="MCP">MCP / AI</button>
+          </div>
+        </div>
+
+        <p id="skills-status" class="skills-status" aria-live="polite"></p>
+
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3 class="skill-group-title">Frontend &amp; Mobile</h3>
+            <ul class="skill-items">
+              <li class="skill-item">React</li>
+              <li class="skill-item">Redux</li>
+              <li class="skill-item">Next.js</li>
+              <li class="skill-item">TypeScript</li>
+              <li class="skill-item">JavaScript (ES6+)</li>
+              <li class="skill-item">HTML5 / CSS3</li>
+              <li class="skill-item">Tailwind CSS</li>
+              <li class="skill-item">Nuxt</li>
+              <li class="skill-item">SPA</li>
+              <li class="skill-item">Flutter</li>
+              <li class="skill-item">Dart</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Backend, APIs &amp; AI</h3>
+            <ul class="skill-items">
+              <li class="skill-item">Node.js</li>
+              <li class="skill-item">Express.js</li>
+              <li class="skill-item">Java</li>
+              <li class="skill-item">Spring Boot</li>
+              <li class="skill-item">Python</li>
+              <li class="skill-item">REST API</li>
+              <li class="skill-item">GraphQL</li>
+              <li class="skill-item">gRPC</li>
+              <li class="skill-item">.NET</li>
+              <li class="skill-item">C#</li>
+              <li class="skill-item">Claude Code</li>
+              <li class="skill-item">MCP</li>
+              <li class="skill-item">GPT-4o Codex</li>
+              <li class="skill-item">Agentic AI Workflows</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Databases &amp; Streaming</h3>
+            <ul class="skill-items">
+              <li class="skill-item">PostgreSQL</li>
+              <li class="skill-item">Supabase</li>
+              <li class="skill-item">Oracle SQL</li>
+              <li class="skill-item">Firestore</li>
+              <li class="skill-item">MongoDB</li>
+              <li class="skill-item">Redis</li>
+              <li class="skill-item">Apache Kafka</li>
+              <li class="skill-item">RabbitMQ</li>
+              <li class="skill-item">Apache Solr</li>
+              <li class="skill-item">Algolia</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Cloud &amp; DevOps</h3>
+            <ul class="skill-items">
+              <li class="skill-item">AWS Lambda</li>
+              <li class="skill-item">AWS S3</li>
+              <li class="skill-item">AWS CloudWatch</li>
+              <li class="skill-item">GCP Cloud Functions</li>
+              <li class="skill-item">GCP Firestore</li>
+              <li class="skill-item">GCP Cloud Storage</li>
+              <li class="skill-item">Firebase Auth</li>
+              <li class="skill-item">GCP Cloud Logging</li>
+              <li class="skill-item">Docker</li>
+              <li class="skill-item">Jenkins</li>
+              <li class="skill-item">GitHub Actions</li>
+              <li class="skill-item">CI/CD</li>
+            </ul>
+          </div>
+
+          <div class="skill-group skill-group--wide">
+            <h3 class="skill-group-title">Architecture &amp; Engineering Practices</h3>
+            <ul class="skill-items">
+              <li class="skill-item">Microservices</li>
+              <li class="skill-item">Distributed Systems</li>
+              <li class="skill-item">System Design</li>
+              <li class="skill-item">Unit Testing</li>
+              <li class="skill-item">Data Structures</li>
+              <li class="skill-item">Algorithms</li>
+              <li class="skill-item">Agile</li>
+              <li class="skill-item">Object-Oriented Design</li>
+              <li class="skill-item">Design Patterns</li>
+              <li class="skill-item">SDLC</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index">04</span>
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </header>
+
+        <div class="education-grid reveal">
+          <article class="edu-card">
+            <span class="edu-period">Sep 2022 – May 2024</span>
+            <h3 class="edu-school">Stevens Institute of Technology</h3>
+            <p class="edu-degree">Master of Science, Computer Science</p>
+            <p class="edu-location">Hoboken, NJ</p>
+          </article>
+
+          <article class="edu-card">
+            <span class="edu-period">Aug 2014 – May 2018</span>
+            <h3 class="edu-school">Shri GS Institute of Technology and Science</h3>
+            <p class="edu-degree">Bachelor of Engineering, Computer Science</p>
+            <p class="edu-location">India</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index">05</span>
+          <h2 id="contact-heading" class="section-title">Get in Touch</h2>
+        </header>
+
+        <div class="contact-grid reveal">
+          <div>
+            <h3 class="contact-headline">
+              Open to full-stack &amp; distributed systems roles across the United States.
+            </h3>
+            <p class="contact-copy">
+              Whether you're building high-throughput commerce platforms, modernizing
+              cloud infrastructure, or adopting agentic engineering workflows, I'd love
+              to connect.
+            </p>
+            <div class="contact-actions">
+              <a
+                id="contact-email-btn"
+                class="btn btn-primary"
+                href="mailto:deepali.nagwade04@gmail.com"
+              >
+                Send an Email
+              </a>
+              <button
+                id="copy-email-btn"
+                class="btn btn-secondary"
+                type="button"
+                data-email="deepali.nagwade04@gmail.com"
+              >
+                Copy Email Address
+              </button>
+              <a
+                id="contact-resume-btn"
+                class="btn btn-ghost"
+                href="assets/Deepali_Nagwade_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Resume PDF ↗
+              </a>
+            </div>
+          </div>
+
+          <ul class="contact-list">
+            <li class="contact-row">
+              <span class="contact-label">Email</span>
+              <a class="contact-value" href="mailto:deepali.nagwade04@gmail.com">
+                deepali.nagwade04@gmail.com
+              </a>
+            </li>
+            <li class="contact-row">
+              <span class="contact-label">Phone</span>
+              <a class="contact-value" href="tel:+15515809432">
+                (551) 580-9432
+              </a>
+            </li>
+            <li class="contact-row">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                class="contact-value"
+                href="https://www.linkedin.com/in/deepalinagwade/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                linkedin.com/in/deepalinagwade ↗
+              </a>
+            </li>
+            <li class="contact-row">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">United States · Open to Relocation</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="current-year">2026</span> Deepali Nagwade. Built with semantic HTML, Vanilla CSS &amp; JS.</span>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a
+          href="https://www.linkedin.com/in/deepalinagwade/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+        <a
+          href="assets/Deepali_Nagwade_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Resume
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
