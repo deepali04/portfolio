@@ -9,42 +9,52 @@
   const root = document.documentElement;
 
   /* ------------------------------------------------------------------------
-     1. Theme Toggle (Light / Dark)
+     1. Theme Switcher (Light / Dark)
      ------------------------------------------------------------------------ */
-  const themeToggle = document.getElementById("theme-toggle");
-  const iconSun = document.getElementById("theme-icon-sun");
-  const iconMoon = document.getElementById("theme-icon-moon");
+  const themeButtons = Array.from(
+    document.querySelectorAll("[data-theme-choice]")
+  );
 
-  function syncThemeIcons() {
-    const isDark = root.getAttribute("data-theme") === "dark";
-    if (iconSun && iconMoon) {
-      // Show sun in dark mode (click to go light), moon in light mode (click to go dark)
-      iconSun.toggleAttribute("hidden", !isDark);
-      iconMoon.toggleAttribute("hidden", isDark);
+  function applyTheme(theme, persist) {
+    const isDark = theme === "dark";
+    if (isDark) {
+      root.setAttribute("data-theme", "dark");
+    } else {
+      root.removeAttribute("data-theme");
     }
-    if (themeToggle) {
-      themeToggle.setAttribute(
-        "aria-label",
-        isDark ? "Switch to light theme" : "Switch to dark theme"
-      );
+
+    themeButtons.forEach((btn) => {
+      const active = btn.dataset.themeChoice === (isDark ? "dark" : "light");
+      btn.setAttribute("aria-pressed", String(active));
+    });
+
+    if (persist) {
+      try {
+        localStorage.setItem("dn-theme", isDark ? "dark" : "light");
+      } catch (e) {}
     }
   }
 
-  syncThemeIcons();
+  applyTheme(root.getAttribute("data-theme") === "dark" ? "dark" : "light", false);
 
-  if (themeToggle) {
-    themeToggle.addEventListener("click", () => {
-      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      if (next === "dark") {
-        root.setAttribute("data-theme", "dark");
-      } else {
-        root.removeAttribute("data-theme");
-      }
-      try {
-        localStorage.setItem("dn-theme", next);
-      } catch (e) {}
-      syncThemeIcons();
+  themeButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      applyTheme(btn.dataset.themeChoice || "light", true);
     });
+  });
+
+  if (window.matchMedia) {
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    const onSchemeChange = (event) => {
+      try {
+        if (!localStorage.getItem("dn-theme")) {
+          applyTheme(event.matches ? "dark" : "light", false);
+        }
+      } catch (e) {}
+    };
+    if (typeof mq.addEventListener === "function") {
+      mq.addEventListener("change", onSchemeChange);
+    }
   }
 
   /* ------------------------------------------------------------------------
